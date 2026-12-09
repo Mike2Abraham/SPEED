@@ -36,9 +36,6 @@
   #marquee-text {
     font-size: 15px !important;
   }
-  .control-btn2-5 {
-    margin-left: 10px !important;
-  }
   /*  Anti scroll horizontal */
   html, body {
     overflow-x: hidden;
@@ -328,11 +325,6 @@
   .control-btn img {
     width: 45px !important;
     height: 45px !important;
-  }
-
-  #volume {
-    width: 42px !important;
-    transform: rotate(270deg) !important;
   }
 }
 

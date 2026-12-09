@@ -16,7 +16,6 @@
   <title>SPEED Electronic</title>
   <link rel="stylesheet" href="./estilos/Estiles.css">
   <link rel="stylesheet" href="./estilos/Estiles-movil.css">
-  <link rel="stylesheet" href="./estilos/estiles-player.css">
   <link rel="stylesheet" href="./estilos/Estiles-anuncios.css">
   <link rel="stylesheet" href="./Dominios/estiles-descargas.css">
   <link rel="stylesheet" href="./estilos/Estiles-animation.css">
@@ -110,17 +109,17 @@
             ✅ Mínimos recomendados:
             Procesador: Dual Core de 2GHz.
             RAM: 4GB.
-            Espacio en disco: 300MB.
+            Espacio en disco: 500MB.
             Sistema operativo: Windows 10 hacia arriba!.
             ⚠️ ¿Sabías que...?
-            ¡Incluso se ha probado en un Pentium 4 con 1GHz y 2GB de RAM! Funciona... aúnque con algún mareo ocasional. Pero estamos en 2025, ¿verdad? 😉
+            ¡Incluso se ha probado en un Pentium 4 con 1GHz y 2GB de RAM! Funciona... aúnque con algún mareo ocasional. Pero estamos en 2026, ¿verdad? 😉
             </p>
           </div>
           <img class="INss" src="./recursos/instal.png">
         </div>
 
         <div class="EXplicacion">
-          <img style="border-radius: 10px;width: 500px;height: 500px;object-fit: contain;" class="INss" src="./recursos/caraCentro_resultado.png">
+          <img style="border-radius: 10px;width: 500px;height: 500px;object-fit: contain;" class="INss" src="./recursos/CAPTURAS-HISTORIA/Screenshot_7.jpg">
 
           <p class="PpP" >
             <z style="font-weight: 800;">¿Qué es SPEED Multimedia Player?</z> 
@@ -163,7 +162,125 @@
       display: flex;
       flex-direction: column;
     }
+
+    /* Contenedor del carrusel */
+.carrusel-luna {
+  display: flex;
+  overflow-x: auto; 
+  gap: 20px; 
+  padding: 20px 10px;
+  scroll-snap-type: x mandatory; 
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #8c52ff rgba(0,0,0,0.3);
+}
+.carrusel-luna::-webkit-scrollbar {
+  height: 8px;
+}
+.carrusel-luna::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.2);
+  border-radius: 10px;
+}
+.carrusel-luna::-webkit-scrollbar-thumb {
+  background-color: #8c52ff;
+  border-radius: 10px;
+}
+.carrusel-luna img {
+  height: 350px; 
+  width: auto; 
+  border-radius: 10px;
+  scroll-snap-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #1a1a2e; 
+  border: 1px solid rgba(140, 82, 255, 0.5);
+}
+
+.carrusel-luna img:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(140, 82, 255, 0.6); 
+}
   </style>
+
+  <section class="el_vacio2">
+      <h1> </h1>
+  </section>
+
+  <div class="aparece">
+    <div style="background: #0d0b16;" class="amanecer"> 
+      <section class="contenido" style="width: 100%; background: #0d0b16; text-align: center; padding: 40px 20px;">
+        
+        <!-- EL TÍTULO PROTAGÓNICO -->
+        <h2 class="subtitulo_negat" style="font-size: 2.5rem; color: #fff; text-shadow: 0 0 15px rgba(140, 82, 255, 0.8);">
+          🌙 Conoce a LUNA: El Cerebro de SPEED 🧠
+        </h2>
+        <h3 style="color: #b57bff; font-size: 1.3rem; margin-top: 10px; font-weight: normal; margin-bottom: 30px;">
+          No es una Inteligencia Artificial. Es un clasificador local, rápido y sin internet.
+        </h3>
+
+        <!-- Aquí puedes poner el logo de LUNA que me mostraste -->
+        <div class="imagen-box" style="max-width: 600px; margin: 0 auto 30px auto;">
+          <img src="./recursos/banner.png" alt="Logo de LUNA Clasificar" style="width: 100%; border-radius: 15px; box-shadow: 0 0 30px rgba(140, 82, 255, 0.4);">
+        </div>
+
+        <!-- TEXTO EXPLICATIVO (El "Elevator Pitch") -->
+        <div style="max-width: 850px; margin: 0 auto; text-align: left; background: rgba(0,0,0,0.3); padding: 25px; border-radius: 15px; border-left: 4px solid #8c52ff;">
+          <p style="color: #e2e8f0; font-size: 1.1rem; line-height: 1.7; margin-bottom: 15px;">
+            ¿Cansado de carpetas desordenadas? <strong>LUNA</strong> es el nuevo módulo interno de SPEED que analiza tus archivos, entiende qué son (series, pelis, anime, AMV, videoclips, grabaciones) y los clasifica automáticamente. Extrae temporadas, capítulos, duración y metadatos sin que muevas un dedo.
+          </p>
+          <p style="color: #e2e8f0; font-size: 1.1rem; line-height: 1.7;">
+            Y lo mejor: <strong>todo ocurre en tu PC.</strong> Sin conexión a internet, sin enviar tus datos a la nube y sin gastar tu ancho de banda. Tu contenido, tus reglas, tu privacidad.
+          </p>
+        </div>
+
+        <!-- LOS 3 SUPERPODERES DE LUNA -->
+        <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 40px;">
+          
+          <!-- Poder 1 -->
+          <div style="background: #1a1a2e; border: 1px solid #8c52ff; border-radius: 15px; padding: 20px; width: 250px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+            <span style="font-size: 2.5rem;">🎬</span>
+            <h4 style="color: #fff; margin: 10px 0;">En el Convertidor</h4>
+            <p style="color: #ccc; font-size: 0.95rem;">Organiza toda la conversión en carpetas (Series, Pelis, Música) con un solo click al terminar.</p>
+          </div>
+
+          <!-- Poder 2 -->
+          <div style="background: #1a1a2e; border: 1px solid #8c52ff; border-radius: 15px; padding: 20px; width: 250px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+            <span style="font-size: 2.5rem;">📺</span>
+            <h4 style="color: #fff; margin: 10px 0;">En el Reproductor</h4>
+            <p style="color: #ccc; font-size: 0.95rem;">Te dice qué capítulo y temporada estás viendo sin leer el nombre del archivo.</p>
+          </div>
+
+          <!-- Poder 3 -->
+          <div style="background: #1a1a2e; border: 1px solid #8c52ff; border-radius: 15px; padding: 20px; width: 250px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+            <span style="font-size: 2.5rem;">🍿</span>
+            <h4 style="color: #fff; margin: 10px 0;">En el Modo Cine</h4>
+            <p style="color: #ccc; font-size: 0.95rem;">Clasifica y organiza tu catálogo de películas, shows y novelas al instante.</p>
+          </div>
+
+        </div>
+
+        <!-- CARRUSEL HORIZONTAL DE PRUEBAS DE LUNA -->
+        <div style="margin-top: 50px; width: 100%;">
+          <h3 style="color: #b57bff; font-size: 1.5rem; margin-bottom: 20px; text-align: center;">
+            🧪 Pruebas de Estrés: La potencia de LUNA en acción
+          </h3>
+          
+          <!-- Contenedor del carrusel -->
+          <div class="carrusel-luna">
+            <!-- Cambia las rutas a /recursos/luna/ y tus imágenes correspondientes -->
+            <img src="./recursos/luna/1.png" alt="Prueba de estrés de LUNA 1">
+            <img src="./recursos/luna/2.png" alt="Prueba de estrés de LUNA 2">
+            <img src="./recursos/luna/3.png" alt="Prueba de estrés de LUNA 3">
+            <img src="./recursos/luna/4.png" alt="Prueba de estrés de LUNA 4">
+            <img src="./recursos/luna/5.png" alt="Prueba de estrés de LUNA 5">
+            <img src="./recursos/luna/6.png" alt="Prueba de estrés de LUNA 6">
+            <img src="./recursos/luna/7.png" alt="Prueba de estrés de LUNA 7">
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </div>
+
 
   <section class="el_vacio2">
       <h1> </h1>
@@ -171,7 +288,15 @@
 
 
   <div class="aparece">
-  <div id="extenciones-container" class="extenciones"></div>
+    <h2 class="subtitulo">👌 Formatos Soportados por SPEED Multimedia Player.</h2>
+    <div id="extenciones-container" class="extenciones"></div>
+  </div>
+
+    <section class="el_vacio2">
+      <h1> </h1>
+  </section>
+  
+  <div class="aparece">
     <section class="contenido">
       <h2 class="subtitulo">👌 Ahora puedes Sincronizar los subtítulos de tus Músicas favoritas ver un Karaoke desde Tu casa.</h2>
       <h2 class="subtitulo2">🍷 SPEED MULTIMEDIA es un software gratuito para PC donde el usuario puede reproducir todo tipo de contenido multimedia</h2>
@@ -191,23 +316,39 @@
       <h1> </h1>
   </section>
 
-  <div class="aparece">
-    <div class="amanecer">
+<div class="aparece">
       <section class="contenido">
-        <h2 class="subtitulo_negat">🔐 La Protección esta de tu lado a modo SPEED 🔑</h2>
-        <h2 class="subtitulo2_negat">🌀 Configura el Convertidor!, Sacale todo el potencial!</h2>
+        
+        <!-- Eslogan Principal (Mantenido) -->
+        <h2 class="subtitulo">🔐 La Automatización está de tu lado a modo SPEED 🔑</h2>
+        <h2 class="subtitulo2">🌀 Configura el Convertidor, ¡Sácale todo el potencial!</h2>
+        
+        <!-- Imagen principal (La del convertidor en acción) -->
         <div class="imagen-box2">
-          <img src="./recursos/Screenshot_61.png" alt="Captura de la app">
+          <img src="./recursos/Screenshot_61.png" alt="Convertidor de SPEED en acción">
 
+          <!-- Imágenes de la interfaz de configuración -->
           <div style="display: flex;flex-direction: row;gap: 15px; align-items: flex-start;margin-top: -60px;">
-            <img style="width: 500px; height: 500px;" src="./recursos/Screenshot_63.png" alt="Captura de la app">
-            <img style="width: 500px; height: 500px;" src="./recursos/Screenshot_58.png" alt="Captura de la app">
+            <img style="width: 500px; height: 500px; object-fit: contain;" src="./recursos/Screenshot_63.png" alt="Configuración del convertidor">
+            <img style="width: 500px; height: 500px; object-fit: contain;" src="./recursos/Screenshot_58.png" alt="Opciones avanzadas de conversión">
           </div>
 
-          <img src="./recursos/Screenshot_1.png" alt="Captura de la app">
+          <!-- NUEVOS TEXTOS: La magia de LUNA al finalizar -->
+          <div style="margin: 30px 0; text-align: center; padding: 0 20px;">
+            <h3 class="subtitulo" >🌙 Cuando termina la conversión, empieza la magia</h3>
+            <p class="subtitulo2" style="color: #e2e8f0; font-size: 1.1rem; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+              No necesitas organizar nada a mano. Al finalizar, <strong>LUNA</strong> toma el control: escanea los archivos generados, detecta si son Series, Pelis, Variados o Música, y los mueve automáticamente a sus respectivas carpetas. <em>Un solo click y todo queda perfectamente clasificado.</em>
+            </p>
+          </div>
+
+          <!-- Las 4 capturas de LUNA organizando -->
+          <div class="imagen-box3">
+            <img src="./recursos/conver/Screenshot_8.png" alt="Resultado de la organización automática">
+            <img src="./recursos/conver/Screenshot_9.png" alt="LUNA detectando series y películas">
+          </div>
+
         </div>
       </section>
-    </div>
   </div>
 
   <section class="el_vacio2">
@@ -219,7 +360,10 @@
       <h2 class="subtitulo">🎵 Puedes organizar toda tu multimedia dentro de la app con pocos click</h2>
       <h2 class="subtitulo2">📂 Con el explorador integrado mas otras funciones sin salir de la app usted tiene el control!</h2>
       <div class="imagen-box">
-        <img src="./recursos/2025-05-22_005347_resultado.png" alt="Captura de la app">
+        <img src="./recursos/2025-05-22_005347_resultado.jpg" alt="Captura de la app">
+      </div>
+      <div class="imagen-box">
+        <img src="./recursos/Screenshot_ds.png" alt="Captura de la app">
       </div>
     </section>
   </div>
@@ -229,16 +373,96 @@
   </section>
 
   <div class="aparece">
+      <section class="contenido">
+        <h2 class="subtitulo">🔰 Ahora Edita la Metadata con SPEED</h2>
+        <h2 class="subtitulo2">🚧 Con el Spedy MetaDATA! realiza facilmente la edición de metadatos de tu galería musical!</h2>
+        <!-- Contenedor para las 3 imágenes -->
+        <div class="galeria-metadatos">
+          <!-- Imagen 1: La ventana prncipal del editor -->
+          <div class="imagen-box">
+            <img src="./recursos/Screenshot_51.png" alt="Editor de metadatos principal de SPEED">
+          </div>
+
+                  <!-- Texto descriptivo del Spedy Tag -->
+          <div class="texto-metadatos">
+            <h3 class="subtitulo">✨ Descubre el poder del <strong>Spedy Tag</strong></h3>
+            <p class="subtitulo2">¿No sabes el nombre exacto de esa canción? No te compliques. Usa la <strong>bolita flotante de Spedy Tag</strong> y deja que LUNA haga la magia. Ella limpia el nombre, busca en bases de datos globales y te trae la carátula, el artista, el álbum y hasta el ISRC con un solo click.</p>
+            <p class="subtitulo2"><em>Metadatos perfectos sin escribir nada. Tú solo presiona el botón, nosotros hacemos el resto.</em></p>
+          </div>
+
+          <!-- Imagen 3: La ventana flotante o el detalle de la bolita -->
+          <div class="imagen-box">
+            <img src="./recursos/Screenshot_25.png" alt="Detalle de la bolita Spedy Tag">
+          </div>
+        </div>
+
+      </section>
+  </div>
+
+
+  <section class="el_vacio2">
+      <h1> </h1>
+  </section>
+
+  <div class="aparece">
     <section class="contenido">
-      <h2 class="subtitulo">🔰 Ahora Edita la Metadata con SPEED</h2>
-      <h2 class="subtitulo2">🚧 Con el Spedy MetaDATA! realiza facilmente la edición de metadatos de tu galería de músical!</h2>
+      <h2 class="subtitulo">🎵 El Autoplay Definitivo</h2>
+      <h2 class="subtitulo2">Dados Custom, listas inteligentes que se adaptan a ti 🎲</h2>
+      
+      <!-- Aquí puedes poner una captura del panel de ajustes de AutoPlay -->
       <div class="imagen-box">
-        <img src="./recursos/Screenshot_51.png" alt="Captura de la app">
+        <img src="./recursos/Screenshot_5.png" alt="Sistema AutoPlay y Dados Custom">
+      </div>
+
+      <div class="texto-audio">
+        <p class="subtitulo2">¿Cansado de elegir canciones manualmente? El sistema <strong>AutoPlay</strong> analiza tus gustos y reproduce automáticamente una lista de 20 canciones al abrir la app. Pero si quieres control absoluto, activa los <strong>Dados Custom</strong>:</p>
+        <ul style="text-align: left; display: inline-block; margin-top: 10px; color: #e2e8f0;">
+            <li class="subtitulo2" >Elige criterios: más escuchadas, menos escuchadas, más recientes, aleatorio, nunca escuchadas...</li>
+            <li class="subtitulo2" >Ajusta la cantidad: desde 2 hasta 50 ítems.</li>
+            <li class="subtitulo2" >Sin repeticiones: el sistema sigue agregando música nueva cuando termina.</li>
+        </ul>
       </div>
     </section>
   </div>
 
   <section class="el_vacio2">
+      <h1> </h1>
+  </section>
+
+    <div class="aparece">
+    <section class="contenido">
+      <h2 class="subtitulo">🎬 El Reproductor de Video Definitivo 🍿</h2>
+      <h2 class="subtitulo2">📺 Organiza, clasifica y reproduce tu contenido sin perder el hilo. ¡La potencia de LUNA en tu pantalla!</h2>
+      
+      <!-- Imagen Principal (La que ya tenías) -->
+      <div class="imagen-box">
+        <img src="./recursos/Screenshot_1.png" alt="Reproductor de video principal de SPEED">
+      </div>
+
+      <!-- Cuadrícula de 4 imágenes (usando tu clase imagen-box3) -->
+      <div class="imagen-box3">
+        <img src="./recursos/Screenshot_21.png" alt="Lista de episodios inteligente de SPEED">
+        <img src="./recursos/Screenshot_20.png" alt="Menú contextual de la lista de episodios">
+      </div>
+
+      <div class="imagen-box3">
+        <img src="./recursos/Screenshot_18.png" alt="LUNA clasificando series y películas">
+        <img src="./recursos/Screenshot_17.png" alt="Explorador de discos integrado">
+      </div>
+
+      <!-- Texto de la sección -->
+      <div class="texto-reproductor">
+        <h3 class="subtitulo2">✨ La Potente Lista de Episodios</h3>
+        <p class="subtitulo2">Tu biblioteca, tus reglas. Crea <strong>listas dinámicas</strong> en segundos, renómbralas a tu gusto y cárgalas con un solo clic. Gracias a los botones de gestión (arriba a la derecha en las capturas), tienes el control total de tu entretenimiento.</p>
+        <p class="subtitulo2">Olvídate de carpetas desordenadas. Nuestra nueva lista no solo guarda tus videos; <strong>LUNA los escanea, los clasifica y te dice exactamente qué capítulo y temporada estás viendo</strong> (como ves en las capturas, detecta series como <em>Dorohedoro</em> al instante).</p>
+        <p class="subtitulo2">Haz clic derecho y accede a un menú contextual rapidísimo: convierte a audio, renombra, abre la carpeta o revisa las propiedades. Y si quieres buscar algo específico, usa los filtros de <strong>Series, Pelis, Shows, Novelas o Variados</strong>.</p>
+        <p class="subtitulo2"><em>Tu contenido, perfectamente ordenado antes de que presiones Play.</em></p>
+      </div>
+
+    </section>
+  </div>
+
+    <section class="el_vacio2">
       <h1> </h1>
   </section>
 
@@ -400,6 +624,18 @@
               <h2 class="subtitulo2_negat">Fecha de Salida: 16/ mayo /2026</h2>
             </div>
 
+            <div class="container-historia">
+              <h2 class="subtitulo2_negat">Versión: 3.1</h2>
+              <img class="imagen-boxH" src="./recursos/CAPTURAS-HISTORIA/cara31.png">
+              <h2 class="subtitulo2_negat">Fecha de Salida: 28/ septiembre /2026</h2>
+            </div>
+
+            <div class="container-historia">
+              <h2 class="subtitulo2_negat">Versión: 3.1.5</h2>
+              <img class="imagen-boxH" src="./recursos/CAPTURAS-HISTORIA/Screenshot_7.jpg">
+              <h2 class="subtitulo2_negat">Fecha de Salida: 6 / diciembre /2026</h2>
+            </div>
+
           </div>
 
       </div>
@@ -425,62 +661,12 @@
               <div class="enunciado"> Más datos técnicos en el apartado de "descargas"</div>
               
               <button class="btn-version">
-                <img src="./recursos/iconitos/downloads.png" class="icoDown">
-                Pulsa aquí para descargar (sin anuncios)
-                
+                Pulsa aquí para descargar
               </button>
             </div>
           </div>
         </div>
       </section>
-    </div>
-  
-  
-    <div class="bottom-player">
-    <div class="progress-water" id="progress-water"></div>
-      <div class="player-controls">
-          <button class="control-btn" id="previous" title="Anterior">
-              <img src="./recursos/player/ant.png" alt="Anterior" class="control-icon">
-          </button>
-          <button class="control-btn play-pause" id="play-pause" title="Play/Pausa">
-              <img src="./recursos/player/play.png" alt="Play/Pause" class="control-icon" id="play-pause-icon">
-          </button>
-          <button class="control-btn" id="mute" title="Silenciar">
-              <img src="./recursos/player/M.png" alt="Silenciar" class="control-icon" id="mute-icon">
-          </button>
-          <button class="control-btn" id="next" title="Siguiente">
-              <img src="./recursos/player/cont.png" alt="Siguiente" class="control-icon">
-          </button>
-          <button class="control-btn2-5" id="add-music" title="Agregar música">
-              <img src="./recursos/player/sumar.png" alt="Agregar música" class="control-icon">
-          </button>
-          <button class="control-btn2" id="toggle-fixed" title="Fijar reproductor">
-              <img src="./recursos/player/pin.png" alt="Fijar reproductor" class="control-icon">
-          </button>
-          <button class="control-btn2" id="show-playlist" title="Mostrar lista">
-              <img src="./recursos/player/list.png" alt="Lista de reproducción" class="control-icon">
-          </button>
-          <div class="volume-slider-container">
-              <input type="range" id="volume" min="0" max="100" step="1" value="70" title="Volumen">
-          </div>
-          
-          <div class="progress-info">
-              <div class="time-info">
-                  <span id="current-time">0:00 -</span>
-                  <span id="duration">0:00</span>
-              </div>
-              <div class="progress-bar">
-                  <div class="progress" id="progress"></div>
-              </div>
-          </div>
-  
-          <div class="track-info">
-              <div class="title-container">
-                  <h3 id="track-title">EMPEZEMOS CON ROCK!!🎵</h3>
-                  <p id="track-artist">HAZ SONAR ESOS PARLANTES 🔊</p>
-              </div>
-          </div>  
-      </div>
     </div>
   
     <div class="flooter">
@@ -497,7 +683,7 @@
           <a class="AaA" href="https://t.me/share/url?url=https://tudominio.com&text=Descarga%20SPEED%20Multimedia" target="_blank"> 
             <img class="icon-red" src="./recursos/telegram-icono.png" alt="Telegram">Comparte la Pagina por Telegram
           </a>
-          <a class="AaA" href="mailto:?subject=SPEED%20Multimedia&body=Descarga%20aquí:%20https://tudominio.com" target="_blank">
+          <a class="AaA" href="mailto:?subject=SPEED%20Multimedia&body=Descarga%20aquí:%20apinirimegret@gmail.com" target="_blank">
             <img class="icon-red" src="./recursos/correo-icono.png" alt="Correo"> Comparte la Pagina por Correo Electronico
           </a>
         </div>
@@ -665,28 +851,12 @@
   </div>
   
   <!-- Modal de lista de reproducción -->
-  <div id="playlist-modal" class="playlist-modal">
-      <div class="modal-header" id="modal-header">
-          <h3>Lista de Reproducción</h3>
-          <button class="close-modal" id="close-modal">&times;</button>
-      </div>
-      <div class="modal-content">
-          <div class="playlist-actions">
-              <button id="clear-playlist" class="playlist-btn">Limpiar lista</button>
-              <button id="shuffle-playlist" class="playlist-btn">Mezclar</button>
-          </div>
-          <ul id="playlist" class="playlist">
-              <!-- Las canciones se agregarán aquí dinámicamente -->
-          </ul>
-      </div>
-  </div>
   
   <input type="file" id="file-input" accept="audio/*" multiple style="display: none;">
 
   <script src="./JS/logica.js"></script>
   <!--<script src="./js/logica-scroll.js"></script>-->
   <script src="./JS/contador-descargas.js"></script>
-  <script src="./JS/logica-player.js"></script>
   <!--<script src="./JS/logica-particulas.js"></script>-->
   <!-- Confeti mágico -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>

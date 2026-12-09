@@ -637,28 +637,3 @@ document.addEventListener('DOMContentLoaded', function() {
         document.head.appendChild(style);
     }
 })();
-
-// ============================================
-// PLAYER OPTIMIZADO (MODIFICACIONES MÍNIMAS)
-// ============================================
-// NOTA: El player ya tiene buena gestión de memoria con revocación de URLs
-// Solo agregamos limpieza adicional para los intervalos internos
-
-(function() {
-    // Extender el player existente con limpieza de eventos internos
-    const originalInit = window.initPlayer || function() {};
-    
-    // Si existe el player, agregar limpieza al cerrar
-    const player = document.querySelector('.bottom-player');
-    if (player) {
-        window.addEventListener('beforeunload', function() {
-            // Limpiar URLs blob del player
-            const audio = document.querySelector('.bottom-player audio');
-            if (audio && audio.src && audio.src.startsWith('blob:')) {
-                URL.revokeObjectURL(audio.src);
-            }
-        }, { once: true });
-    }
-})();
-
-console.log('🚀 Optimización de memoria aplicada correctamente');
